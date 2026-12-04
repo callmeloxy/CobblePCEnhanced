@@ -40,8 +40,8 @@ If you would like to host a server for CobblePCEnhanced while supporting the pro
 
 ## Downloads
 
-- [CurseForge]()
-- [Modrinth]()
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblepcenhanced)
+- [Modrinth](https://modrinth.com/mod/cobblepcenhanced)
 
 ## Development Status
 
