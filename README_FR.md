@@ -40,8 +40,8 @@ Si vous souhaitez héberger un serveur pour CobblePCEnhanced tout en soutenant l
 
 ## Téléchargements
 
-- [Modrinth]()
-- [CurseForge]()
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblepcenhanced)
+- [Modrinth](https://modrinth.com/mod/cobblepcenhanced)
 
 ## État du développement
 
