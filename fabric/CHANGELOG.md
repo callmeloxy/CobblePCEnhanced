@@ -1,16 +1,26 @@
 Changelog
-1.7.6
-Summary
+
+## 1.7.6
+
+### Summary
+
 This update adds compatibility with Cobblemon 1.8.2, 1.8.3, and 1.8.4 and makes Ctrl + Auto Type keep manually selected wallpapers on special boxes.
 
-Fixed
+### Fixed
+
 Fixed Ctrl + Auto Type resetting manually selected wallpapers on Alpha, Shiny, Radiant, and Free boxes to the default wallpaper
-Added
+
+### Added
+
 Added compatibility with Cobblemon 1.8.2, 1.8.3, and 1.8.4
-Changed
+
+### Changed
+
 Changed Ctrl + Auto Type so it only applies type wallpapers to type boxes and keeps manual wallpapers on Alpha, Shiny, Radiant, and Free boxes
 Updated the accepted Cobblemon version range
-Notes
+
+### Notes
+
 No change to box layout, sorting, or saved data
 Supported Cobblemon versions: 1.6.1 to 1.8.4
 Minecraft: 1.21.1
