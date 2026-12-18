@@ -1,3 +1,37 @@
+# Changelog
+
+## 1.8.0
+
+### Summary
+
+This update brings CobblePCEnhanced to NeoForge. The Fabric and NeoForge versions now share the same code and have the same features, except the Trinkets belt slot, which stays Fabric only.
+
+### Added
+
+- Added a NeoForge version for Minecraft 1.21.1 (NeoForge 21.1.x)
+
+### Changed
+
+- Reorganized the mod internally so the Fabric and NeoForge versions share the same code
+
+- Renamed the downloaded files to cobblepcenhanced-fabric-1.21.1-<version>.jar and cobblepcenhanced-neoforge-1.21.1-<version>.jar</version></version>
+
+### Notes
+
+- No change to features, box layout, sorting, or saved data on Fabric
+
+- The mod ID is unchanged, so existing worlds keep their PC data
+
+- On NeoForge, the Remote PC works when held in the main hand or off hand (Trinkets is Fabric only)
+
+- Supported Cobblemon versions: 1.6.1 to 1.8.4
+
+- Minecraft: 1.21.1
+
+- Mod loaders: Fabric and NeoForge
+
+- Full Radiant integration compatibility with Cobblemon 1.8.x has not yet been validated
+
 Changelog
 
 ## 1.7.6
